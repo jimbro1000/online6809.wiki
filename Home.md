@@ -5,7 +5,7 @@ Documentation for the online Motorola 6809 Emulator.
 The difference between [assembly language](https://github.com/jimbro1000/online6809/wiki/Assembly-Language), machine language, and machine code.
 
 ## About the 6809
-As an introduction to this microprocessor read the [6809 Overview](http://6809.uk/doc/doku.php?id=6809_overview).
+As an introduction to this microprocessor read the [6809 Overview](https://github.com/jimbro1000/online6809/wiki/6809-Overview).
 
 ## About the emulator
 What the [interactive 6809 emulator](http://6809.uk/doc/doku.php?id=interactive_6809_emulator) is designed to be used for.
