@@ -2,7 +2,7 @@
 Documentation for the online Motorola 6809 Emulator.
 
 ## What is Assembly Language?
-The difference between [assembly language](http://6809.uk/doc/doku.php?id=assembly_language), machine language, and machine code.
+The difference between [assembly language](https://github.com/jimbro1000/online6809/wiki/Assembly-Language), machine language, and machine code.
 
 ## About the 6809
 As an introduction to this microprocessor read the [6809 Overview](http://6809.uk/doc/doku.php?id=6809_overview).
