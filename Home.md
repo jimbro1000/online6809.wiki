@@ -1,0 +1,14 @@
+# Online 6809 Emulator
+Documentation for the online Motorola 6809 Emulator.
+
+## What is Assembly Language?
+The difference between [assembly language](http://6809.uk/doc/doku.php?id=assembly_language), machine language, and machine code.
+
+## About the 6809
+As an introduction to this microprocessor read the [6809 Overview](http://6809.uk/doc/doku.php?id=6809_overview).
+
+## About the emulator
+What the [interactive 6809 emulator](http://6809.uk/doc/doku.php?id=interactive_6809_emulator) is designed to be used for.
+
+## Getting started
+The emulator includes a bare-bones operating system which will boot up when the page is loaded. The program runs until it hits a breakpoint.
