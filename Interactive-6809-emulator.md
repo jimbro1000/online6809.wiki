@@ -28,7 +28,7 @@ Once you've assembled a program its code labels will be available in this list. 
 ### Assembly language input
 This is where you enter and edit your assembly language program. By default this will be a simple 'Hello World' program; simply click the Assemble button, then click Run in the Machine State panel to see what it does. More sample programs are available on the Examples menu. Or Click the Clear button and copy/paste from an external editor.
 
-This assembler is designed to be compatible with most common 6809 formats, as well as adding features of its own (more on [assembler syntax](http://6809.uk/doc/doku.php?id=assembler_syntax)). Beware that it is buggy and it's advisable not to attempt anything too complex with it.
+This assembler is designed to be compatible with most common 6809 formats, as well as adding features of its own (more on [assembler syntax](https://github.com/jimbro1000/online6809/wiki/Assembler-Syntax)). Beware that it is buggy and it's advisable not to attempt anything too complex with it.
 
 * Comments are preceded by a semicolon (or asterisk for compatibility)
 * Define a label by following it with a colon (though this is not usually necessary (compatibility))
